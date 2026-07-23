@@ -139,6 +139,61 @@ Mecz o trzecie miejsce w 2026 roku zakończył się wynikiem 6:4 i silnie podnos
 
 Wniosek o braku pogorszenia późniejszych rund pozostaje więc stabilny.
 
+### 4.6 Ranking FIFA wyjaśniał dużą część pogromów
+
+Do wyników 2026 dołączono ranking FIFA opublikowany 11 czerwca, przed
+rozpoczęciem turnieju. W fazie grupowej:
+
+| Różnica miejsc w rankingu | Mecze | Pogromy | Udział pogromów |
+|---|---:|---:|---:|
+| Poniżej 20 miejsc | 24 | 1 | 4,2% |
+| Co najmniej 20 miejsc | 48 | 17 | 35,4% |
+
+Siedemnaście z osiemnastu pogromów wydarzyło się zatem w parach oddalonych
+o co najmniej 20 miejsc. To silna zależność opisowa, ale nie dowód, że sam
+ranking lub rozszerzenie turnieju spowodowały wynik.
+
+### 4.7 Konfederacje wykorzystały nowe miejsca nierówno
+
+| Konfederacja | Drużyny 2022 | Drużyny 2026 | Awans do 1/16 | Odsetek |
+|---|---:|---:|---:|---:|
+| CAF | 5 | 10 | 9 | 90,0% |
+| CONMEBOL | 4 | 6 | 5 | 83,3% |
+| UEFA | 13 | 16 | 13 | 81,3% |
+| CONCACAF | 4 | 6 | 3 | 50,0% |
+| AFC | 6 | 9 | 2 | 22,2% |
+| OFC | 0 | 1 | 0 | 0,0% |
+
+Awans nie jest pełną miarą jakości: zależy również od grupy, terminarza i zasad
+wyboru najlepszych drużyn z trzecich miejsc. Pokazuje jednak, że dodatkowa
+reprezentacja konfederacji nie przyniosła jednolitego wyniku.
+
+### 4.8 Symulowana dodatkowa kohorta
+
+Nie da się jednoznacznie odtworzyć, które drużyny zakwalifikowałyby się do
+hipotetycznego mundialu 32-drużynowego rozgrywanego w 2026 roku. Stosujemy więc
+jawną heurystykę:
+
+1. liczymy zmianę rzeczywistej liczby uczestników każdej konfederacji między
+   turniejami 2022 i 2026;
+2. w każdej konfederacji oznaczamy tylu najniżej notowanych uczestników 2026,
+   ile wynosiła ta zmiana;
+3. porównujemy ich wynik turniejowy.
+
+| Konfederacja | Symulowane dodatkowe drużyny | Do 1/16 | Do 1/8 |
+|---|---:|---:|---:|
+| AFC | 3 | 0 | 0 |
+| CAF | 5 | 4 | 0 |
+| CONCACAF | 2 | 0 | 0 |
+| CONMEBOL | 2 | 2 | 1 |
+| OFC | 1 | 0 | 0 |
+| UEFA | 3 | 1 | 0 |
+
+Łącznie siedem z szesnastu reprezentacji symulowanej kohorty wyszło z grupy,
+a jedna dotarła do 1/8 finału. W tym wariancie najlepiej obroniły się dodatkowe
+miejsca CAF i CONMEBOL. Wynik zależy jednak od definicji kohorty i nie jest
+rekonstrukcją dawnych zasad eliminacji.
+
 ## 5. Kontekst historyczny
 
 Na tle turniejów 1998–2022 mundial 2026:
@@ -162,6 +217,8 @@ przyczyną było rozszerzenie turnieju.
 4. **Późniejsze rundy nie pogorszyły się** względem 2022 roku.
 5. Rozszerzenie zmieniło strukturę turnieju: więcej nierównych spotkań pojawiło
    się na początku, ale dodatkowa runda działała jak filtr przed końcową fazą.
+6. **Dodatkowe miejsca nie miały jednakowej wartości sportowej**: w jawnej
+   symulacji najlepiej wykorzystały je CAF i CONMEBOL.
 
 Najuczciwszy nagłówek brzmi zatem:
 
@@ -173,7 +230,8 @@ Najuczciwszy nagłówek brzmi zatem:
 - Jedna edycja z 48 drużynami nie pozwala oddzielić efektu formatu od specyfiki
   konkretnego turnieju.
 - Wynik nie mierzy jakości pressingu, kreacji sytuacji ani poziomu technicznego.
-- Analiza nie uwzględnia jeszcze rankingów sprzed turnieju ani kursów rynkowych.
+- Ranking FIFA jest przybliżeniem siły i może nierówno wyceniać konfederacje.
+- Symulowana dodatkowa kohorta nie odtwarza hipotetycznych eliminacji.
 - Losowanie, kontuzje, klimat, podróże i decyzje taktyczne mogą wpływać na wynik.
 - Mecze nie są w pełni niezależnymi obserwacjami, ponieważ te same drużyny grają
   wielokrotnie.
@@ -185,11 +243,10 @@ Najuczciwszy nagłówek brzmi zatem:
 
 Kolejna wersja może:
 
-- połączyć mecze z rankingiem FIFA sprzed każdego turnieju;
-- oszacować oczekiwaną różnicę bramek na podstawie różnicy siły zespołów;
+- połączyć mecze z rankingiem FIFA sprzed wcześniejszych turniejów;
+- oszacować oczekiwaną różnicę bramek na podstawie punktów rankingowych;
 - dodać xG i liczbę sytuacji dla porównywalnych edycji;
-- sprawdzić, czy nowe miejsca kwalifikacyjne odpowiadały za większość wysokich
-  zwycięstw;
+- porównać rankingową definicję dodatkowej kohorty z wynikami eliminacji;
 - zastosować model hierarchiczny z efektami drużyny i turnieju.
 
 ## 9. Reprodukowalność

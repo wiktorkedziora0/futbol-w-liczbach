@@ -2,7 +2,10 @@ import json
 import unittest
 from pathlib import Path
 
+import pandas as pd
+
 from src.pipeline import EXPECTED_MATCHES, RAW_DIR, YEARS, normalize_stage, parse_match
+from src.context_analysis import build_context_outputs, load_context
 
 
 class StageNormalizationTests(unittest.TestCase):
@@ -50,7 +53,29 @@ class RawSnapshotTests(unittest.TestCase):
             payload = json.loads(path.read_text(encoding="utf-8-sig"))
             self.assertEqual(len(payload["matches"]), EXPECTED_MATCHES[year], year)
 
+    def test_2026_context_has_every_team_once(self):
+        context = load_context()
+        self.assertEqual(len(context), 48)
+        self.assertFalse(context["team"].duplicated().any())
+
+
+class ContextAnalysisTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        matches = pd.read_csv(Path("data/processed/matches.csv"))
+        cls.outputs = build_context_outputs(matches)
+
+    def test_rank_gap_concentrates_blowouts(self):
+        summary = self.outputs["rank_gap_summary.csv"].set_index("rank_gap_group")
+        self.assertEqual(int(summary.loc["Co najmniej 20 miejsc", "blowouts"]), 17)
+        self.assertEqual(int(summary["blowouts"].sum()), 18)
+
+    def test_simulated_expansion_cohort_totals(self):
+        summary = self.outputs["expansion_cohort_summary.csv"]
+        self.assertEqual(int(summary["simulated_additional_teams"].sum()), 16)
+        self.assertEqual(int(summary["reached_round_of_32"].sum()), 7)
+        self.assertEqual(int(summary["reached_round_of_16"].sum()), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
-

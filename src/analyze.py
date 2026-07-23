@@ -7,6 +7,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+from context_analysis import build_context_outputs
+
 
 ROOT = Path(__file__).resolve().parents[1]
 PROCESSED_DIR = ROOT / "data" / "processed"
@@ -299,6 +301,7 @@ def main() -> None:
         raise ValueError("Kontrola jakości SQL wykryła zduplikowane klucze meczów.")
 
     bootstrap = bootstrap_differences(df)
+    build_context_outputs(df)
     historical_plot(summary)
     scope_comparison_plot(df)
     distribution_plot(df)

@@ -1,0 +1,49 @@
+team,confederation,fifa_rank,group_points,group_goal_difference,blowout_losses,reached_round_of_32,reached_round_of_16,teams_2022,teams_2026,additional_slots,rank_within_confederation,simulated_additional_cohort
+Argentina,CONMEBOL,1,9,7,0,1,1,4,6,2,6.0,0
+Spain,UEFA,2,7,5,0,1,1,13,16,3,16.0,0
+France,UEFA,3,9,8,0,1,1,13,16,3,15.0,0
+England,UEFA,4,7,4,0,1,1,13,16,3,14.0,0
+Portugal,UEFA,5,5,5,0,1,1,13,16,3,13.0,0
+Brazil,CONMEBOL,6,7,6,0,1,1,4,6,2,5.0,0
+Morocco,CAF,7,7,3,0,1,1,5,10,5,10.0,0
+Netherlands,UEFA,8,7,6,0,1,0,13,16,3,12.0,0
+Belgium,UEFA,9,5,4,0,1,1,13,16,3,11.0,0
+Germany,UEFA,10,6,6,0,1,0,13,16,3,10.0,0
+Croatia,UEFA,11,6,0,0,1,0,13,16,3,9.0,0
+Colombia,CONMEBOL,13,7,3,0,1,1,4,6,2,4.0,0
+Mexico,CONCACAF,14,9,6,0,1,1,4,6,2,6.0,0
+Senegal,CAF,15,3,2,0,1,0,5,10,5,9.0,0
+Uruguay,CONMEBOL,16,2,-1,0,0,0,4,6,2,3.0,0
+USA,CONCACAF,17,6,4,0,1,1,4,6,2,5.0,0
+Japan,AFC,18,5,4,0,1,0,6,9,3,9.0,0
+Switzerland,UEFA,19,7,4,0,1,1,13,16,3,8.0,0
+Iran,AFC,20,3,0,0,0,0,6,9,3,8.0,0
+Turkey,UEFA,22,3,-2,0,0,0,13,16,3,7.0,0
+Ecuador,CONMEBOL,23,4,0,0,1,0,4,6,2,2.0,1
+Austria,UEFA,24,4,0,0,1,0,13,16,3,6.0,0
+South Korea,AFC,25,3,-1,0,0,0,6,9,3,7.0,0
+Australia,AFC,27,4,0,0,1,0,6,9,3,6.0,0
+Algeria,CAF,28,4,-2,1,1,0,5,10,5,8.0,0
+Egypt,CAF,29,5,2,0,1,1,5,10,5,7.0,0
+Canada,CONCACAF,30,4,5,0,1,1,4,6,2,4.0,0
+Norway,UEFA,31,6,1,1,1,1,13,16,3,5.0,0
+Ivory Coast,CAF,33,6,2,0,1,0,5,10,5,6.0,0
+Panama,CONCACAF,34,0,-4,0,0,0,4,6,2,3.0,0
+Sweden,UEFA,38,4,0,1,1,0,13,16,3,4.0,0
+Czech Republic,UEFA,40,1,-4,1,0,0,13,16,3,3.0,1
+Paraguay,CONMEBOL,41,4,-2,1,1,1,4,6,2,1.0,1
+Scotland,UEFA,42,3,-3,1,0,0,13,16,3,2.0,1
+Tunisia,CAF,45,0,-10,2,0,0,5,10,5,5.0,1
+DR Congo,CAF,46,4,1,0,1,0,5,10,5,4.0,1
+Uzbekistan,AFC,50,0,-9,1,0,0,6,9,3,5.0,0
+Qatar,AFC,56,1,-8,1,0,0,6,9,3,4.0,0
+Iraq,AFC,57,0,-11,3,0,0,6,9,3,3.0,1
+South Africa,CAF,60,4,-1,0,1,0,5,10,5,3.0,1
+Saudi Arabia,AFC,61,2,-4,1,0,0,6,9,3,2.0,1
+Jordan,AFC,63,0,-5,0,0,0,6,9,3,1.0,1
+Bosnia & Herzegovina,UEFA,64,4,-1,1,1,0,13,16,3,1.0,1
+Cape Verde,CAF,67,3,0,0,1,0,5,10,5,2.0,1
+Ghana,CAF,73,4,0,0,1,0,5,10,5,1.0,1
+Curaçao,CONCACAF,82,1,-8,1,0,0,4,6,2,2.0,1
+Haiti,CONCACAF,83,0,-6,1,0,0,4,6,2,1.0,1
+New Zealand,OFC,85,1,-6,1,0,0,0,1,1,1.0,1

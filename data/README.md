@@ -46,3 +46,20 @@ oficjalnych relacji FIFA:
 OpenFootball jest projektem społecznościowym aktualizowanym ręcznie, a nie
 oficjalnym API FIFA. Pipeline wykonuje testy spójności, lecz nie zastępują one
 pełnego audytu wszystkich 104 protokołów meczowych.
+
+## Ranking i konfederacje 2026
+
+Plik `data/raw/context/worldcup_2026_teams.csv` łączy uczestników z
+konfederacją i rankingiem FIFA opublikowanym 11 czerwca 2026 roku.
+
+Źródła:
+
+- [ranking FIFA przed turniejem](https://inside.fifa.com/fifa-world-ranking/men);
+- [archiwalna lista rankingowa uczestników](https://www.mlssoccer.com/news/fifa-world-rankings-every-team-at-the-world-cup);
+- [oficjalna alokacja miejsc FIFA](https://inside.fifa.com/en/organisation/media-releases/bureau-of-the-council-recommends-slot-allocation-for-the-2026-fifa-wor-2878254).
+
+„Symulowana dodatkowa kohorta” nie odtwarza hipotetycznych eliminacji.
+Dla każdej konfederacji bierze różnicę między rzeczywistą liczbą jej
+uczestników w 2026 i 2022 roku, a następnie oznacza tylu najniżej notowanych
+uczestników mundialu 2026. To jawna heurystyka służąca analizie wrażliwości,
+a nie lista drużyn, które na pewno nie zakwalifikowałyby się w dawnym formacie.
