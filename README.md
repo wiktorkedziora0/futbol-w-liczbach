@@ -59,6 +59,7 @@ turnieju?
 data/
   raw/openfootball/       # zamrożone pliki źródłowe
   processed/              # oczyszczone dane i wyniki
+docs/portfolio-seria.md   # plan i standard serii
 reports/analiza.md        # pełny raport
 sql/                      # kontrole i agregacje SQL
 src/pipeline.py           # czyszczenie, walidacja, SQLite
@@ -101,7 +102,9 @@ Szczegóły pochodzenia i ograniczeń danych znajdują się w
 
 - Porównujemy jedną edycję 48-zespołową z wcześniejszymi turniejami.
 - Wynik meczu nie mierzy całej jakości gry.
-- Nie kontrolujemy jeszcze siły drużyn rankingiem sprzed turnieju.
+- Ranking FIFA jest tylko przybliżeniem siły reprezentacji i może nierówno
+  wyceniać konfederacje.
+- Symulowana dodatkowa kohorta nie odtwarza hipotetycznych eliminacji.
 - Nie można oddzielić wpływu formatu od losowania, warunków, podróży i taktyki.
 - Dane 2026 pochodzą z ręcznie aktualizowanego projektu społecznościowego.
 
