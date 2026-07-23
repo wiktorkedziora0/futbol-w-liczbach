@@ -104,7 +104,6 @@ Szczegóły pochodzenia i ograniczeń danych znajdują się w
 - Wynik meczu nie mierzy całej jakości gry.
 - Ranking FIFA jest tylko przybliżeniem siły reprezentacji i może nierówno
   wyceniać konfederacje.
-- Symulowana dodatkowa kohorta nie odtwarza hipotetycznych eliminacji.
 - Nie można oddzielić wpływu formatu od losowania, warunków, podróży i taktyki.
 - Dane 2026 pochodzą z ręcznie aktualizowanego projektu społecznościowego.
 

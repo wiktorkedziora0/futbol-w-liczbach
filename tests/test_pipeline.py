@@ -70,12 +70,5 @@ class ContextAnalysisTests(unittest.TestCase):
         self.assertEqual(int(summary.loc["Co najmniej 20 miejsc", "blowouts"]), 17)
         self.assertEqual(int(summary["blowouts"].sum()), 18)
 
-    def test_simulated_expansion_cohort_totals(self):
-        summary = self.outputs["expansion_cohort_summary.csv"]
-        self.assertEqual(int(summary["simulated_additional_teams"].sum()), 16)
-        self.assertEqual(int(summary["reached_round_of_32"].sum()), 7)
-        self.assertEqual(int(summary["reached_round_of_16"].sum()), 1)
-
-
 if __name__ == "__main__":
     unittest.main()

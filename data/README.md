@@ -58,8 +58,7 @@ konfederacją i rankingiem FIFA opublikowanym 11 czerwca 2026 roku.
 - [archiwalna lista rankingowa uczestników](https://www.mlssoccer.com/news/fifa-world-rankings-every-team-at-the-world-cup);
 - [oficjalna alokacja miejsc FIFA](https://inside.fifa.com/en/organisation/media-releases/bureau-of-the-council-recommends-slot-allocation-for-the-2026-fifa-wor-2878254).
 
-„Symulowana dodatkowa kohorta” nie odtwarza hipotetycznych eliminacji.
-Dla każdej konfederacji bierze różnicę między rzeczywistą liczbą jej
-uczestników w 2026 i 2022 roku, a następnie oznacza tylu najniżej notowanych
-uczestników mundialu 2026. To jawna heurystyka służąca analizie wrażliwości,
-a nie lista drużyn, które na pewno nie zakwalifikowałyby się w dawnym formacie.
+Porównanie konfederacji opisuje wyłącznie faktyczny skład turniejów i wyniki
+ich uczestników. Nie przypisujemy konkretnym reprezentacjom hipotetycznego
+statusu „dodatkowej drużyny”, ponieważ wymagałoby to odtworzenia alternatywnych
+eliminacji.

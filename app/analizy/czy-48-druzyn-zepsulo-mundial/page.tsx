@@ -26,46 +26,6 @@ const confederations = [
   { name: "OFC", count: "0/1", value: 0.0 },
 ] as const;
 
-const expansionRows = [
-  { name: "AFC", old: 6, current: 9, added: 3, r32: 0, r16: 0 },
-  { name: "CAF", old: 5, current: 10, added: 5, r32: 4, r16: 0 },
-  { name: "CONCACAF", old: 4, current: 6, added: 2, r32: 0, r16: 0 },
-  { name: "CONMEBOL", old: 4, current: 6, added: 2, r32: 2, r16: 1 },
-  { name: "OFC", old: 0, current: 1, added: 1, r32: 0, r16: 0 },
-  { name: "UEFA", old: 13, current: 16, added: 3, r32: 1, r16: 0 },
-] as const;
-
-const expansionTeams = [
-  { confederation: "AFC", teams: [
-    { name: "Irak", result: "grupa" },
-    { name: "Arabia Saudyjska", result: "grupa" },
-    { name: "Jordania", result: "grupa" },
-  ] },
-  { confederation: "CAF", teams: [
-    { name: "Tunezja", result: "grupa" },
-    { name: "DR Konga", result: "1/16" },
-    { name: "RPA", result: "1/16" },
-    { name: "Republika Zielonego Przylądka", result: "1/16" },
-    { name: "Ghana", result: "1/16" },
-  ] },
-  { confederation: "CONCACAF", teams: [
-    { name: "Curaçao", result: "grupa" },
-    { name: "Haiti", result: "grupa" },
-  ] },
-  { confederation: "CONMEBOL", teams: [
-    { name: "Ekwador", result: "1/16" },
-    { name: "Paragwaj", result: "1/8" },
-  ] },
-  { confederation: "OFC", teams: [
-    { name: "Nowa Zelandia", result: "grupa" },
-  ] },
-  { confederation: "UEFA", teams: [
-    { name: "Czechy", result: "grupa" },
-    { name: "Szkocja", result: "grupa" },
-    { name: "Bośnia i Hercegowina", result: "1/16" },
-  ] },
-] as const;
-
 const biggestResults = [
   ["14.06.2026", "Niemcy — Curaçao", "7 : 1"],
   ["18.06.2026", "Kanada — Katar", "6 : 0"],
@@ -107,8 +67,8 @@ export default function AnalysisPage() {
             <div className="story-thesis">
               Rozszerzenie do 48 drużyn zbiegło się z wyraźnym wzrostem liczby
               jednostronnych spotkań w grupach. Późniejsze rundy pozostały
-              wyrównane, a dodatkowe miejsca dały bardzo różne wyniki
-              poszczególnym konfederacjom.
+              wyrównane, a wyniki reprezentacji poszczególnych konfederacji
+              były bardzo zróżnicowane.
             </div>
             <div className="story-meta">
               <span>23 lipca 2026</span>
@@ -122,7 +82,7 @@ export default function AnalysisPage() {
           <div className="shell story-ribbon-grid">
             <div><strong>25,0%</strong><span>pogromów w grupach 2026</span><small>10,4% w 2022</small></div>
             <div><strong>17/18</strong><span>pogromów przy dużej luce rankingu</span><small>co najmniej 20 miejsc</small></div>
-            <div><strong>7/16</strong><span>symulowanej dodatkowej kohorty w 1/16</span><small>metoda rankingowa</small></div>
+            <div><strong>68,8%</strong><span>bliskich meczów w nowej 1/16</span><small>różnica najwyżej jednego gola</small></div>
           </div>
         </section>
 
@@ -295,57 +255,6 @@ export default function AnalysisPage() {
               </p>
             </section>
 
-            <section className="story-chart-section">
-              <p className="takeaway">W symulacji najlepiej obroniły się dodatkowe miejsca CAF i CONMEBOL</p>
-              <h2>Gdzie rozszerzenie się obroniło?</h2>
-              <div className="expansion-summary">
-                <div><strong>16</strong><span>symulowanych dodatkowych drużyn</span></div>
-                <div><strong>7</strong><span>awansowało do 1/16 finału</span></div>
-                <div><strong>1</strong><span>awansowała do 1/8 finału</span></div>
-              </div>
-              <div className="data-table-wrap expansion-table">
-                <table>
-                  <caption>Reprezentacja konfederacji i wynik symulowanej dodatkowej kohorty</caption>
-                  <thead><tr><th>Konfederacja</th><th>2022</th><th>2026</th><th>Różnica</th><th>Do 1/16</th><th>Do 1/8</th></tr></thead>
-                  <tbody>
-                    {expansionRows.map((row) => (
-                      <tr key={row.name}><th>{row.name}</th><td>{row.old}</td><td>{row.current}</td><td>+{row.added}</td><td>{row.r32}</td><td>{row.r16}</td></tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <div className="expansion-team-list" aria-label="Reprezentacje oznaczone jako symulowane dodatkowe miejsca">
-                <div>
-                  <p className="section-kicker">Kto konkretnie?</p>
-                  <h3>Reprezentacje z symulowanych dodatkowych miejsc</h3>
-                </div>
-                <div className="expansion-team-grid">
-                  {expansionTeams.map((group) => (
-                    <section className="expansion-team-card" key={group.confederation}>
-                      <h4>{group.confederation}</h4>
-                      <ul>
-                        {group.teams.map((team) => (
-                          <li key={team.name}>
-                            <span>{team.name}</span>
-                            <b data-result={team.result}>{team.result}</b>
-                          </li>
-                        ))}
-                      </ul>
-                    </section>
-                  ))}
-                </div>
-              </div>
-              <div className="method-warning">
-                <strong>To symulacja, nie alternatywna tabela eliminacji.</strong>
-                <p>
-                  Dla każdej konfederacji bierzemy wzrost rzeczywistej liczby
-                  uczestników względem 2022, a następnie oznaczamy tylu najniżej
-                  notowanych uczestników mundialu 2026. Metoda nie dowodzi,
-                  które drużyny zakwalifikowałyby się przy dawnych zasadach.
-                </p>
-              </div>
-            </section>
-
             <section className="scoreboard-section">
               <p className="section-kicker">Najwyższe wyniki fazy grupowej 2026</p>
               <div className="scoreboard-table-wrap">
@@ -373,15 +282,6 @@ export default function AnalysisPage() {
                   <p><a href="https://inside.fifa.com/en/organisation/media-releases/bureau-of-the-council-recommends-slot-allocation-for-the-2026-fifa-wor-2878254" rel="noreferrer" target="_blank">Oficjalna alokacja FIFA</a> oraz rzeczywisty skład turniejów 2022 i 2026.</p>
                 </div>
               </div>
-              <details className="cohort-details">
-                <summary>Skład symulowanej dodatkowej kohorty</summary>
-                <p>
-                  Ten sam spis jest widoczny wyżej przy tabeli dodatkowych
-                  miejsc. Zostawiamy go tutaj jako skrót metodologiczny:
-                  drużyny wskazano najpierw w ramach konfederacji, a następnie
-                  porównano ich wynik turniejowy.
-                </p>
-              </details>
               <ul className="limitations-list">
                 <li>Jedna edycja nie pozwala oddzielić wpływu formatu od losowania i formy zespołów.</li>
                 <li>Ranking FIFA jest przybliżeniem siły i może inaczej wyceniać konfederacje.</li>

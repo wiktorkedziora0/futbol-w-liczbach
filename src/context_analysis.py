@@ -68,18 +68,12 @@ def team_performance(matches: pd.DataFrame, context: pd.DataFrame) -> pd.DataFra
     return pd.DataFrame(records)
 
 
-def mark_expansion_cohort(performance: pd.DataFrame) -> pd.DataFrame:
+def add_confederation_counts(performance: pd.DataFrame) -> pd.DataFrame:
     result = performance.copy()
     result["teams_2022"] = result["confederation"].map(TEAMS_2022)
     teams_2026 = result.groupby("confederation")["team"].transform("size")
     result["teams_2026"] = teams_2026
     result["additional_slots"] = result["teams_2026"] - result["teams_2022"]
-    result["rank_within_confederation"] = result.groupby("confederation")["fifa_rank"].rank(
-        method="first", ascending=False
-    )
-    result["simulated_additional_cohort"] = (
-        result["rank_within_confederation"] <= result["additional_slots"]
-    ).astype(int)
     return result
 
 
@@ -121,24 +115,14 @@ def confederation_summary(cohort: pd.DataFrame) -> pd.DataFrame:
 
 def build_context_outputs(matches: pd.DataFrame) -> dict[str, pd.DataFrame]:
     context = load_context()
-    performance = mark_expansion_cohort(team_performance(matches, context))
+    performance = add_confederation_counts(team_performance(matches, context))
     confederations = confederation_summary(performance)
     rank_gaps = rank_gap_summary(matches, context)
-    simulated = performance[performance["simulated_additional_cohort"].eq(1)].copy()
-    expansion = (
-        simulated.groupby("confederation", as_index=False)
-        .agg(
-            simulated_additional_teams=("team", "size"),
-            reached_round_of_32=("reached_round_of_32", "sum"),
-            reached_round_of_16=("reached_round_of_16", "sum"),
-        )
-    )
 
     outputs = {
         "team_context_performance.csv": performance,
         "rank_gap_summary.csv": rank_gaps,
         "confederation_summary.csv": confederations,
-        "expansion_cohort_summary.csv": expansion,
     }
     for name, frame in outputs.items():
         frame.to_csv(PROCESSED_DIR / name, index=False)

@@ -168,43 +168,6 @@ Awans nie jest pełną miarą jakości: zależy również od grupy, terminarza i
 wyboru najlepszych drużyn z trzecich miejsc. Pokazuje jednak, że dodatkowa
 reprezentacja konfederacji nie przyniosła jednolitego wyniku.
 
-### 4.8 Symulowana dodatkowa kohorta
-
-Nie da się jednoznacznie odtworzyć, które drużyny zakwalifikowałyby się do
-hipotetycznego mundialu 32-drużynowego rozgrywanego w 2026 roku. Stosujemy więc
-jawną heurystykę:
-
-1. liczymy zmianę rzeczywistej liczby uczestników każdej konfederacji między
-   turniejami 2022 i 2026;
-2. w każdej konfederacji oznaczamy tylu najniżej notowanych uczestników 2026,
-   ile wynosiła ta zmiana;
-3. porównujemy ich wynik turniejowy.
-
-| Konfederacja | Symulowane dodatkowe drużyny | Do 1/16 | Do 1/8 |
-|---|---:|---:|---:|
-| AFC | 3 | 0 | 0 |
-| CAF | 5 | 4 | 0 |
-| CONCACAF | 2 | 0 | 0 |
-| CONMEBOL | 2 | 2 | 1 |
-| OFC | 1 | 0 | 0 |
-| UEFA | 3 | 1 | 0 |
-
-Konkretny skład tej symulowanej kohorty:
-
-| Konfederacja | Reprezentacje | Najlepszy wynik |
-|---|---|---|
-| AFC | Irak, Arabia Saudyjska, Jordania | faza grupowa |
-| CAF | Tunezja, DR Konga, RPA, Republika Zielonego Przylądka, Ghana | 1/16 finału |
-| CONCACAF | Curaçao, Haiti | faza grupowa |
-| CONMEBOL | Ekwador, Paragwaj | 1/8 finału |
-| OFC | Nowa Zelandia | faza grupowa |
-| UEFA | Czechy, Szkocja, Bośnia i Hercegowina | 1/16 finału |
-
-Łącznie siedem z szesnastu reprezentacji symulowanej kohorty wyszło z grupy,
-a jedna dotarła do 1/8 finału. W tym wariancie najlepiej obroniły się dodatkowe
-miejsca CAF i CONMEBOL. Wynik zależy jednak od definicji kohorty i nie jest
-rekonstrukcją dawnych zasad eliminacji.
-
 ## 5. Kontekst historyczny
 
 Na tle turniejów 1998–2022 mundial 2026:
@@ -228,9 +191,6 @@ przyczyną było rozszerzenie turnieju.
 4. **Późniejsze rundy nie pogorszyły się** względem 2022 roku.
 5. Rozszerzenie zmieniło strukturę turnieju: więcej nierównych spotkań pojawiło
    się na początku, ale dodatkowa runda działała jak filtr przed końcową fazą.
-6. **Dodatkowe miejsca nie miały jednakowej wartości sportowej**: w jawnej
-   symulacji najlepiej wykorzystały je CAF i CONMEBOL.
-
 Najuczciwszy nagłówek brzmi zatem:
 
 > 48 drużyn nie zepsuło całego mundialu. Zwiększyło nierówność przede wszystkim
@@ -242,7 +202,6 @@ Najuczciwszy nagłówek brzmi zatem:
   konkretnego turnieju.
 - Wynik nie mierzy jakości pressingu, kreacji sytuacji ani poziomu technicznego.
 - Ranking FIFA jest przybliżeniem siły i może nierówno wyceniać konfederacje.
-- Symulowana dodatkowa kohorta nie odtwarza hipotetycznych eliminacji.
 - Losowanie, kontuzje, klimat, podróże i decyzje taktyczne mogą wpływać na wynik.
 - Mecze nie są w pełni niezależnymi obserwacjami, ponieważ te same drużyny grają
   wielokrotnie.
@@ -257,7 +216,8 @@ Kolejna wersja może:
 - połączyć mecze z rankingiem FIFA sprzed wcześniejszych turniejów;
 - oszacować oczekiwaną różnicę bramek na podstawie punktów rankingowych;
 - dodać xG i liczbę sytuacji dla porównywalnych edycji;
-- porównać rankingową definicję dodatkowej kohorty z wynikami eliminacji;
+- porównać przebieg eliminacji 2022 i 2026 bez przypisywania konkretnym
+  reprezentacjom hipotetycznego statusu „dodatkowej drużyny”;
 - zastosować model hierarchiczny z efektami drużyny i turnieju.
 
 ## 9. Reprodukowalność
