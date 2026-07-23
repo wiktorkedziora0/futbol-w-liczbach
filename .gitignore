@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
+node_modules/
+.next/
+out/
+.vercel/
+*.tsbuildinfo
+.tmp/

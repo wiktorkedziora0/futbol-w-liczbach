@@ -1,0 +1,6 @@
+tournament,comparison_scope,matches,goals_per_match,mean_abs_goal_diff,close_match_pct,blowout_pct,scoreless_pct,draw_90_pct
+2022,common_knockout,16,3.25,1.5,56.3,25.0,6.3,31.3
+2022,group_stage,48,2.5,1.375,62.5,10.4,12.5,20.8
+2026,common_knockout,16,3.188,1.438,62.5,12.5,6.3,25.0
+2026,group_stage,72,2.986,1.653,52.8,25.0,9.7,27.8
+2026,round_of_32,16,2.625,1.25,68.8,12.5,0.0,31.3
