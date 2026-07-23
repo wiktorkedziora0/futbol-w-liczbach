@@ -35,6 +35,37 @@ const expansionRows = [
   { name: "UEFA", old: 13, current: 16, added: 3, r32: 1, r16: 0 },
 ] as const;
 
+const expansionTeams = [
+  { confederation: "AFC", teams: [
+    { name: "Irak", result: "grupa" },
+    { name: "Arabia Saudyjska", result: "grupa" },
+    { name: "Jordania", result: "grupa" },
+  ] },
+  { confederation: "CAF", teams: [
+    { name: "Tunezja", result: "grupa" },
+    { name: "DR Konga", result: "1/16" },
+    { name: "RPA", result: "1/16" },
+    { name: "Republika Zielonego Przylądka", result: "1/16" },
+    { name: "Ghana", result: "1/16" },
+  ] },
+  { confederation: "CONCACAF", teams: [
+    { name: "Curaçao", result: "grupa" },
+    { name: "Haiti", result: "grupa" },
+  ] },
+  { confederation: "CONMEBOL", teams: [
+    { name: "Ekwador", result: "1/16" },
+    { name: "Paragwaj", result: "1/8" },
+  ] },
+  { confederation: "OFC", teams: [
+    { name: "Nowa Zelandia", result: "grupa" },
+  ] },
+  { confederation: "UEFA", teams: [
+    { name: "Czechy", result: "grupa" },
+    { name: "Szkocja", result: "grupa" },
+    { name: "Bośnia i Hercegowina", result: "1/16" },
+  ] },
+] as const;
+
 const biggestResults = [
   ["14.06.2026", "Niemcy — Curaçao", "7 : 1"],
   ["18.06.2026", "Kanada — Katar", "6 : 0"],
@@ -283,6 +314,27 @@ export default function AnalysisPage() {
                   </tbody>
                 </table>
               </div>
+              <div className="expansion-team-list" aria-label="Reprezentacje oznaczone jako symulowane dodatkowe miejsca">
+                <div>
+                  <p className="section-kicker">Kto konkretnie?</p>
+                  <h3>Reprezentacje z symulowanych dodatkowych miejsc</h3>
+                </div>
+                <div className="expansion-team-grid">
+                  {expansionTeams.map((group) => (
+                    <section className="expansion-team-card" key={group.confederation}>
+                      <h4>{group.confederation}</h4>
+                      <ul>
+                        {group.teams.map((team) => (
+                          <li key={team.name}>
+                            <span>{team.name}</span>
+                            <b data-result={team.result}>{team.result}</b>
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  ))}
+                </div>
+              </div>
               <div className="method-warning">
                 <strong>To symulacja, nie alternatywna tabela eliminacji.</strong>
                 <p>
@@ -324,10 +376,10 @@ export default function AnalysisPage() {
               <details className="cohort-details">
                 <summary>Skład symulowanej dodatkowej kohorty</summary>
                 <p>
-                  AFC: Irak, Arabia Saudyjska, Jordania · CAF: Tunezja, DR Konga,
-                  RPA, Republika Zielonego Przylądka, Ghana · CONCACAF: Curaçao,
-                  Haiti · CONMEBOL: Ekwador, Paragwaj · OFC: Nowa Zelandia ·
-                  UEFA: Czechy, Szkocja, Bośnia i Hercegowina.
+                  Ten sam spis jest widoczny wyżej przy tabeli dodatkowych
+                  miejsc. Zostawiamy go tutaj jako skrót metodologiczny:
+                  drużyny wskazano najpierw w ramach konfederacji, a następnie
+                  porównano ich wynik turniejowy.
                 </p>
               </details>
               <ul className="limitations-list">

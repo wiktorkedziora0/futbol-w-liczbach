@@ -189,6 +189,17 @@ jawną heurystykę:
 | OFC | 1 | 0 | 0 |
 | UEFA | 3 | 1 | 0 |
 
+Konkretny skład tej symulowanej kohorty:
+
+| Konfederacja | Reprezentacje | Najlepszy wynik |
+|---|---|---|
+| AFC | Irak, Arabia Saudyjska, Jordania | faza grupowa |
+| CAF | Tunezja, DR Konga, RPA, Republika Zielonego Przylądka, Ghana | 1/16 finału |
+| CONCACAF | Curaçao, Haiti | faza grupowa |
+| CONMEBOL | Ekwador, Paragwaj | 1/8 finału |
+| OFC | Nowa Zelandia | faza grupowa |
+| UEFA | Czechy, Szkocja, Bośnia i Hercegowina | 1/16 finału |
+
 Łącznie siedem z szesnastu reprezentacji symulowanej kohorty wyszło z grupy,
 a jedna dotarła do 1/8 finału. W tym wariancie najlepiej obroniły się dodatkowe
 miejsca CAF i CONMEBOL. Wynik zależy jednak od definicji kohorty i nie jest
