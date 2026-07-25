@@ -6,13 +6,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: baseUrl,
-      lastModified: new Date("2026-07-23"),
+      lastModified: new Date("2026-07-25"),
       changeFrequency: "monthly",
       priority: 1,
     },
     {
       url: `${baseUrl}${siteConfig.analysisUrl}`,
-      lastModified: new Date("2026-07-23"),
+      lastModified: new Date("2026-07-25"),
       changeFrequency: "yearly",
       priority: 0.9,
     },

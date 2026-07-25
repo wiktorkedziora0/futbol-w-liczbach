@@ -56,9 +56,14 @@ konfederacją i rankingiem FIFA opublikowanym 11 czerwca 2026 roku.
 
 - [ranking FIFA przed turniejem](https://inside.fifa.com/fifa-world-ranking/men);
 - [archiwalna lista rankingowa uczestników](https://www.mlssoccer.com/news/fifa-world-rankings-every-team-at-the-world-cup);
-- [oficjalna alokacja miejsc FIFA](https://inside.fifa.com/en/organisation/media-releases/bureau-of-the-council-recommends-slot-allocation-for-the-2026-fifa-wor-2878254).
+- [oficjalna alokacja miejsc FIFA](https://inside.fifa.com/en/organisation/media-releases/bureau-of-the-council-recommends-slot-allocation-for-the-2026-fifa-wor-2878254);
+- [ocena Technical Study Group FIFA po fazie grupowej](https://inside.fifa.com/talent-development/technical-study-group/news/tsg-technical-insights-world-cup-2026-otto-addo-gilberto-silva).
 
 Porównanie konfederacji opisuje wyłącznie faktyczny skład turniejów i wyniki
 ich uczestników. Nie przypisujemy konkretnym reprezentacjom hipotetycznego
 statusu „dodatkowej drużyny”, ponieważ wymagałoby to odtworzenia alternatywnych
 eliminacji.
+
+Plik `raw/context/fifa_tsg_2026.md` dokumentuje sposób wykorzystania oficjalnej
+oceny FIFA jako źródła kontekstowego. Nie jest ona źródłem wyników meczów ani
+wejściem do obliczeń.

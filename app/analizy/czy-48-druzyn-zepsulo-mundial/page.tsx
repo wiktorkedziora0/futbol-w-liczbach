@@ -71,7 +71,7 @@ export default function AnalysisPage() {
               były bardzo zróżnicowane.
             </div>
             <div className="story-meta">
-              <span>23 lipca 2026</span>
+              <span>Aktualizacja: 25 lipca 2026</span>
               <span>552 mecze</span>
               <span>ranking FIFA z 11.06.2026</span>
             </div>
@@ -93,8 +93,10 @@ export default function AnalysisPage() {
               <a href="#werdykt">Werdykt</a>
               <a href="#pogromy">Pogromy</a>
               <a href="#etapy">Etapy turnieju</a>
+              <a href="#niepewnosc">Niepewność</a>
               <a href="#ranking">Ranking FIFA</a>
               <a href="#konfederacje">Konfederacje</a>
+              <a href="#fifa">Perspektywa FIFA</a>
               <a href="#metoda">Metoda i źródła</a>
             </nav>
           </aside>
@@ -196,6 +198,55 @@ export default function AnalysisPage() {
               </p>
             </section>
 
+            <section id="niepewnosc" className="story-chart-section story-section-paper">
+              <p className="takeaway">Wzrost jest duży, ale jedna edycja nadal daje ograniczoną pewność</p>
+              <h2>Mocny sygnał. Jeszcze nie dowód przyczynowy.</h2>
+              <p className="chart-subtitle">
+                Pogromy w fazie grupowej 2026 względem 2022
+              </p>
+              <div className="uncertainty-summary">
+                <div>
+                  <strong>2,4×</strong>
+                  <span>częściej niż w 2022</span>
+                </div>
+                <div>
+                  <strong>+14,6 pp</strong>
+                  <span>obserwowana różnica</span>
+                </div>
+                <div>
+                  <strong>p = 0,0595</strong>
+                  <span>test permutacyjny</span>
+                </div>
+              </div>
+              <div
+                className="confidence-figure"
+                role="img"
+                aria-label="Bootstrapowy 95-procentowy przedział różnicy udziału pogromów wynosi od 1,4 do 27,8 punktu procentowego, przy obserwowanej różnicy 14,6 punktu."
+              >
+                <div className="confidence-labels">
+                  <span>−5 pp</span>
+                  <span>0</span>
+                  <span>10</span>
+                  <span>20</span>
+                  <span>30 pp</span>
+                </div>
+                <div className="confidence-track">
+                  <span className="confidence-zero" />
+                  <span className="confidence-range" />
+                  <span className="confidence-point">
+                    <b>+14,6 pp</b>
+                  </span>
+                </div>
+                <p>95% przedział bootstrapowy: od +1,4 do +27,8 pp</p>
+              </div>
+              <p className="chart-conclusion">
+                Bootstrap nie obejmuje zera, ale test permutacyjny jest tuż
+                powyżej umownego progu 0,05. Dwie poprawne metody dają graniczny
+                obraz, dlatego wynik traktujemy jako silny sygnał, nie ostateczny
+                dowód wpływu formatu.
+              </p>
+            </section>
+
             <header className="story-chapter">
               <p className="section-kicker">Rozdział II · Eliminacje i konfederacje</p>
               <h2>Czy dodatkowe miejsca miały sens?</h2>
@@ -255,6 +306,48 @@ export default function AnalysisPage() {
               </p>
             </section>
 
+            <section id="fifa" className="story-chart-section">
+              <p className="takeaway">Oficjalna ocena FIFA i nasze wyniki nie muszą się wykluczać</p>
+              <h2>Czy turniej był konkurencyjny? To zależy od miary.</h2>
+              <div className="perspective-grid">
+                <article>
+                  <span className="section-kicker">Ocena zespołu technicznego FIFA</span>
+                  <strong>Obawy o łatwe mecze uznano za niepotwierdzone</strong>
+                  <p>
+                    Eksperci FIFA podkreślali opór słabszych reprezentacji,
+                    awanse dziewięciu zespołów CAF i brak serii powtarzających
+                    się bardzo wysokich porażek.
+                  </p>
+                  <a
+                    href="https://inside.fifa.com/talent-development/technical-study-group/news/tsg-technical-insights-world-cup-2026-otto-addo-gilberto-silva"
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    Czytaj ocenę FIFA →
+                  </a>
+                </article>
+                <article>
+                  <span className="section-kicker">Co pokazuje rozkład wyników</span>
+                  <strong>Pogromy nadal występowały ponad dwa razy częściej</strong>
+                  <p>
+                    Jednocześnie 54 z 72 meczów grupowych nie zakończyły się
+                    różnicą co najmniej trzech goli. Większość spotkań mogła
+                    wyglądać konkurencyjnie, mimo wyraźnie cięższego ogona
+                    rozkładu.
+                  </p>
+                  <div className="share-strip" aria-label="75 procent meczów bez pogromu i 25 procent pogromów">
+                    <span style={{ width: "75%" }}>75% bez pogromu</span>
+                    <b style={{ width: "25%" }}>25% pogromów</b>
+                  </div>
+                </article>
+              </div>
+              <p className="chart-conclusion">
+                Oficjalna narracja opisuje większość spotkań i historie
+                mniejszych drużyn. Nasza analiza mierzy zmianę częstości
+                skrajnych wyników. Obie perspektywy mogą być prawdziwe.
+              </p>
+            </section>
+
             <section className="scoreboard-section">
               <p className="section-kicker">Najwyższe wyniki fazy grupowej 2026</p>
               <div className="scoreboard-table-wrap">
@@ -280,6 +373,10 @@ export default function AnalysisPage() {
                 <div>
                   <strong>Miejsca</strong>
                   <p><a href="https://inside.fifa.com/en/organisation/media-releases/bureau-of-the-council-recommends-slot-allocation-for-the-2026-fifa-wor-2878254" rel="noreferrer" target="_blank">Oficjalna alokacja FIFA</a> oraz rzeczywisty skład turniejów 2022 i 2026.</p>
+                </div>
+                <div>
+                  <strong>Kontekst techniczny</strong>
+                  <p><a href="https://inside.fifa.com/talent-development/technical-study-group/news/tsg-technical-insights-world-cup-2026-otto-addo-gilberto-silva" rel="noreferrer" target="_blank">Ocena Technical Study Group FIFA</a> po fazie grupowej, zestawiona z naszym rozkładem wyników.</p>
                 </div>
               </div>
               <ul className="limitations-list">

@@ -3,30 +3,35 @@ import Link from "next/link";
 import { ArrowIcon, GitHubIcon } from "@/components/icons";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
-import { coreMetrics, processSteps, siteConfig } from "@/lib/site";
+import {
+  capabilities,
+  evidenceStandards,
+  processSteps,
+  siteConfig,
+} from "@/lib/site";
 
 export default function HomePage() {
   return (
     <>
       <SiteHeader />
       <main>
-        <section className="hero analytical-grid">
+        <section className="hero portfolio-hero analytical-grid">
           <div className="shell hero-grid">
             <div className="hero-copy">
-              <p className="eyebrow">Data Analytics × SQL × Sport</p>
+              <p className="eyebrow">Publiczne portfolio · Data Analytics + AI</p>
               <h1>
-                Opinie przemijają.
+                Pytania się zmieniają.
                 <br />
-                <span>Dane zostają.</span>
+                <span>Dowody zostają.</span>
               </h1>
               <p className="hero-lead">
-                Reprodukowalne analizy futbolu, które pokazują nie tylko co się
-                wydarzyło, ale również skąd to wiemy.
+                Zamieniam ciekawe problemy w odtwarzalne analizy: od pozyskania
+                danych i kodu po statystykę, wizualizację oraz uczciwy wniosek.
               </p>
               <div className="hero-actions">
-                <Link className="button button-dark" href={siteConfig.analysisUrl}>
-                  Zobacz pierwszą analizę <ArrowIcon className="icon" />
-                </Link>
+                <a className="button button-dark" href="#raporty">
+                  Zobacz raporty <ArrowIcon className="icon icon-down" />
+                </a>
                 <a
                   className="text-link"
                   href={siteConfig.githubUrl}
@@ -38,26 +43,69 @@ export default function HomePage() {
               </div>
             </div>
 
-            <div aria-label="Zakres pierwszej analizy" className="hero-metrics">
-              {coreMetrics.map((metric) => (
-                <div className="hero-metric" key={metric.label}>
-                  <span className="metric-label">{metric.label}</span>
-                  <strong>{metric.value}</strong>
-                  <span>{metric.suffix}</span>
+            <aside className="evidence-ledger" aria-label="Standard publikacji">
+              <p className="metric-label">Standard publikacji</p>
+              {evidenceStandards.map((standard, index) => (
+                <div className="evidence-item" key={standard.title}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <div>
+                    <strong>{standard.title}</strong>
+                    <p>{standard.text}</p>
+                  </div>
                 </div>
               ))}
-            </div>
+            </aside>
           </div>
         </section>
 
-        <section className="featured-section" id="analizy">
+        <section className="method-section process-first" id="proces">
+          <div className="shell">
+            <div className="section-heading">
+              <div>
+                <p className="eyebrow">Proces analityczny</p>
+                <h2>Od pytania do publicznego raportu</h2>
+              </div>
+              <p className="section-intro">
+                Każdy temat przechodzi tę samą ścieżkę. Dzięki temu efekt można
+                ocenić nie tylko po wykresie, lecz także po jakości całej pracy.
+              </p>
+            </div>
+            <ol className="process-list">
+              {processSteps.map((step) => (
+                <li key={step.number}>
+                  <span className="process-number">{step.number}</span>
+                  <strong>{step.title}</strong>
+                  <p>{step.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className="capabilities-section" aria-labelledby="capabilities-title">
+          <div className="shell capabilities-grid">
+            <div>
+              <p className="eyebrow eyebrow-yellow">Warsztat</p>
+              <h2 id="capabilities-title">Narzędzia dobierane do problemu</h2>
+            </div>
+            <ul>
+              {capabilities.map((capability) => (
+                <li key={capability}>{capability}</li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="featured-section" id="raporty">
           <div className="shell">
             <div className="section-heading section-heading-inverse">
               <div>
-                <p className="eyebrow eyebrow-yellow">Analiza 001 · lipiec 2026</p>
+                <p className="eyebrow eyebrow-yellow">
+                  Raport 001 · Seria: {siteConfig.footballSeriesName}
+                </p>
                 <h2>Czy 48 drużyn zepsuło mundial?</h2>
               </div>
-              <div className="heading-facts" aria-label="Metadane analizy">
+              <div className="heading-facts" aria-label="Metadane raportu">
                 <span>
                   <small>Próba</small>
                   552 mecze
@@ -71,22 +119,26 @@ export default function HomePage() {
 
             <div className="featured-grid">
               <div className="featured-copy">
+                <div className="report-tags" aria-label="Kategorie raportu">
+                  <span>Sport</span>
+                  <span>Statystyka</span>
+                  <span>Data storytelling</span>
+                </div>
                 <div className="thesis-box">
                   <span className="eyebrow eyebrow-yellow">Główna teza</span>
                   <p>
                     Więcej nierównych meczów pojawiło się głównie w grupach.
-                    Nowa 1/16 finału i późniejsze rundy pozostały
-                    konkurencyjne.
+                    Nowa 1/16 finału i późniejsze rundy pozostały konkurencyjne.
                   </p>
                 </div>
                 <p>
-                  Średnia dla całego turnieju sugeruje prosty werdykt. Dopiero
-                  porównanie tych samych etapów pokazuje, gdzie naprawdę
-                  powstała różnica.
+                  Raport łączy wyniki meczów, ranking FIFA, testy statystyczne
+                  i analizę konfederacji. Każdy wniosek ma wskazane źródło oraz
+                  ograniczenia.
                 </p>
                 <div className="featured-actions">
                   <Link className="feature-link" href={siteConfig.analysisUrl}>
-                    Czytaj pełną analizę <ArrowIcon className="icon" />
+                    Czytaj pełny raport <ArrowIcon className="icon" />
                   </Link>
                   <a
                     className="code-link"
@@ -117,76 +169,58 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="archive-section">
+        <section className="archive-section" id="analizy">
           <div className="shell">
             <div className="section-heading">
               <div>
-                <p className="eyebrow">Archiwum projektów</p>
-                <h2>Jedna analiza. Pełny proces.</h2>
+                <p className="eyebrow">Biblioteka raportów</p>
+                <h2>Różne tematy. Ten sam standard.</h2>
               </div>
               <p className="section-intro">
-                Każdy projekt zawiera pytanie, dane, kod, walidację, wnioski i
-                ograniczenia — bez ukrywania niewygodnych wyników.
+                Sport jest pierwszym laboratorium danych. Kolejne raporty mogą
+                dotyczyć biznesu, rynku, automatyzacji i zastosowań AI.
               </p>
             </div>
 
             <div className="archive-list">
               <Link className="archive-row" href={siteConfig.analysisUrl}>
                 <span className="archive-number">001</span>
-                <span className="archive-status">Opublikowana</span>
+                <span className="archive-status">Opublikowany</span>
                 <span className="archive-title">
                   Czy 48 drużyn zepsuło mundial?
                 </span>
-                <span className="archive-meta">Python · SQL · statystyka</span>
+                <span className="archive-meta">Sport · Python · SQL</span>
                 <ArrowIcon className="archive-arrow" />
               </Link>
               <div className="archive-row archive-row-muted">
                 <span className="archive-number">002</span>
-                <span className="archive-status">W przygotowaniu</span>
-                <span className="archive-title">Następne pytanie wybierzemy na podstawie danych.</span>
-                <span className="archive-meta">Temat w researchu</span>
+                <span className="archive-status">Research</span>
+                <span className="archive-title">
+                  Następne pytanie wybierzemy na podstawie danych
+                </span>
+                <span className="archive-meta">Nowa kategoria</span>
               </div>
             </div>
-          </div>
-        </section>
-
-        <section className="method-section" id="metodologia">
-          <div className="shell">
-            <div className="section-heading">
-              <div>
-                <p className="eyebrow">Metodologia</p>
-                <h2>Od pytania do publicznego kodu</h2>
-              </div>
-            </div>
-            <ol className="process-list">
-              {processSteps.map((step) => (
-                <li key={step.number}>
-                  <span className="process-number">{step.number}</span>
-                  <strong>{step.title}</strong>
-                  <p>{step.text}</p>
-                </li>
-              ))}
-            </ol>
           </div>
         </section>
 
         <section className="about-section" id="o-projekcie">
           <div className="shell about-grid">
             <div>
-              <p className="eyebrow eyebrow-yellow">O projekcie</p>
-              <h2>Sport jest laboratorium. Analityka — warsztatem.</h2>
+              <p className="eyebrow eyebrow-yellow">O portfolio</p>
+              <h2>Nie kolekcja wykresów. Zapis sposobu myślenia.</h2>
             </div>
             <div className="about-copy">
               <p>
-                Futbol dostarcza pytań, ale celem jest pokazanie pełnego
-                warsztatu analityka: pozyskania danych, SQL, Pythona,
-                statystyki, wizualizacji i komunikacji wyników.
+                Celem jest pokazanie pełnego warsztatu analityka: jak powstaje
+                pytanie, skąd biorą się dane, jak sprawdzane są wyniki i gdzie
+                kończy się pewność, a zaczyna interpretacja.
               </p>
               <div className="methodology-note">
                 <span className="eyebrow">Reprodukowalność</span>
                 <p>
-                  Dane źródłowe, transformacje, testy i obliczenia są publiczne.
-                  Każdy wniosek można odtworzyć z udostępnionego pipeline’u.
+                  Źródła, transformacje, testy i obliczenia są publiczne.
+                  Każdy raport można prześledzić od surowych danych do wniosku.
                 </p>
               </div>
             </div>

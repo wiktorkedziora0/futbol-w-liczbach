@@ -40,6 +40,8 @@ Każdy plik źródłowy został zapisany w repozytorium, a jego suma SHA-256 zna
 się w `data/processed/source_manifest.csv`. Wyniki finału i meczu o trzecie
 miejsce w 2026 roku sprawdzono z oficjalnymi relacjami
 [FIFA](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights).
+Jako niezależny kontekst interpretacyjny wykorzystano również
+[ocenę Technical Study Group FIFA po fazie grupowej](https://inside.fifa.com/talent-development/technical-study-group/news/tsg-technical-insights-world-cup-2026-otto-addo-gilberto-silva).
 
 W przypadku dogrywki używamy wyniku po 120 minutach. Seria rzutów karnych
 wyłania zwycięzcę, lecz jej trafienia nie są traktowane jako gole w meczu.
@@ -168,6 +170,24 @@ Awans nie jest pełną miarą jakości: zależy również od grupy, terminarza i
 wyboru najlepszych drużyn z trzecich miejsc. Pokazuje jednak, że dodatkowa
 reprezentacja konfederacji nie przyniosła jednolitego wyniku.
 
+### 4.8 Oficjalna ocena FIFA a rozkład wyników
+
+Technical Study Group FIFA ocenił po fazie grupowej, że wcześniejsze obawy
+o wzrost liczby łatwych spotkań nie potwierdziły się. Eksperci wskazywali m.in.
+na konkurencyjność debiutantów, awans dziewięciu z dziesięciu reprezentacji CAF
+oraz brak powtarzających się serii bardzo wysokich porażek.
+
+Nasze wyniki opisują inny fragment obrazu:
+
+- **54 z 72 meczów grupowych (75%) nie było pogromami**;
+- jednocześnie udział pogromów wzrósł z **10,4% do 25,0%**;
+- nowa 1/16 finału była wyrównana — **68,8%** meczów zakończyło się różnicą
+  najwyżej jednego gola.
+
+Obie interpretacje mogą być prawdziwe. Oficjalna ocena opisuje większość
+spotkań i sportowe historie mniejszych reprezentacji. Analiza rozkładu mierzy
+natomiast, czy skrajnie jednostronne wyniki pojawiały się częściej niż wcześniej.
+
 ## 5. Kontekst historyczny
 
 Na tle turniejów 1998–2022 mundial 2026:
@@ -191,6 +211,8 @@ przyczyną było rozszerzenie turnieju.
 4. **Późniejsze rundy nie pogorszyły się** względem 2022 roku.
 5. Rozszerzenie zmieniło strukturę turnieju: więcej nierównych spotkań pojawiło
    się na początku, ale dodatkowa runda działała jak filtr przed końcową fazą.
+6. **Ocena konkurencyjności zależy od miary**: większość meczów nie była
+   pogromami, ale ich udział wzrósł ponad dwukrotnie.
 Najuczciwszy nagłówek brzmi zatem:
 
 > 48 drużyn nie zepsuło całego mundialu. Zwiększyło nierówność przede wszystkim

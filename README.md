@@ -94,6 +94,7 @@ Pipeline:
 - [OpenFootball World Cup JSON](https://github.com/openfootball/worldcup.json)
 - [FIFA — terminarz i wyniki 2026](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/match-schedule-fixtures-results-teams-stadiums)
 - [FIFA — statystyki turnieju](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/statistics)
+- [FIFA Technical Study Group — ocena fazy grupowej](https://inside.fifa.com/talent-development/technical-study-group/news/tsg-technical-insights-world-cup-2026-otto-addo-gilberto-silva)
 
 Szczegóły pochodzenia i ograniczeń danych znajdują się w
 [`data/README.md`](data/README.md).

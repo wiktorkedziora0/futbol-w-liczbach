@@ -8,18 +8,18 @@ export function SiteFooter() {
         <div className="footer-brand">
           <div className="wordmark wordmark-inverse">
             <span aria-hidden="true" className="brand-square" />
-            <span>Futbol / w liczbach</span>
+            <span>Analityka / w liczbach</span>
           </div>
           <p>
-            Niezależne portfolio analityczne. Dane są fundamentem, a uczciwa
-            interpretacja — celem.
+            Publiczne portfolio analityczne. Od pytania i danych po walidację,
+            wizualizację i wnioski.
           </p>
         </div>
         <div className="footer-links">
           <div>
             <span className="eyebrow">Nawigacja</span>
-            <Link href="/#analizy">Analizy</Link>
-            <Link href="/#metodologia">Metodologia</Link>
+            <Link href="/#proces">Proces</Link>
+            <Link href="/#raporty">Raporty</Link>
             <Link href="/#o-projekcie">O projekcie</Link>
           </div>
           <div>
@@ -27,15 +27,14 @@ export function SiteFooter() {
             <a href={siteConfig.githubUrl} rel="noreferrer" target="_blank">
               GitHub
             </a>
-            <Link href={siteConfig.analysisUrl}>Analiza 001</Link>
+            <Link href={siteConfig.analysisUrl}>Raport 001</Link>
           </div>
         </div>
       </div>
       <div className="shell footer-bottom">
-        <span>© 2026 Futbol w liczbach</span>
+        <span>© 2026 Analityka w liczbach</span>
         <span>Analiza danych to proces, nie opinia.</span>
       </div>
     </footer>
   );
 }
-

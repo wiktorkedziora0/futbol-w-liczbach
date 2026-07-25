@@ -6,14 +6,14 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="shell header-inner">
-        <Link aria-label="Futbol w liczbach — strona główna" className="wordmark" href="/">
+        <Link aria-label="Analityka w liczbach — strona główna" className="wordmark" href="/">
           <span aria-hidden="true" className="brand-square" />
-          <span>Futbol / w liczbach</span>
+          <span>Analityka / w liczbach</span>
         </Link>
 
         <nav aria-label="Główna nawigacja" className="desktop-nav">
-          <Link href="/#analizy">Analizy</Link>
-          <Link href="/#metodologia">Metodologia</Link>
+          <Link href="/#proces">Proces</Link>
+          <Link href="/#raporty">Raporty</Link>
           <Link href="/#o-projekcie">O projekcie</Link>
         </nav>
 
@@ -29,8 +29,8 @@ export function SiteHeader() {
         <details className="mobile-menu">
           <summary aria-label="Otwórz menu">Menu</summary>
           <nav aria-label="Nawigacja mobilna">
-            <Link href="/#analizy">Analizy</Link>
-            <Link href="/#metodologia">Metodologia</Link>
+            <Link href="/#proces">Proces</Link>
+            <Link href="/#raporty">Raporty</Link>
             <Link href="/#o-projekcie">O projekcie</Link>
             <a href={siteConfig.githubUrl} rel="noreferrer" target="_blank">
               GitHub
@@ -41,4 +41,3 @@ export function SiteHeader() {
     </header>
   );
 }
-
